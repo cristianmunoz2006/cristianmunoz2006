@@ -1,3 +1,9 @@
+<!--
+CONFIG
+FULL_NAME: Cristian Andres Muñoz Montenegro
+GITHUB_USER: cristianmunoz2006
+-->
+
 ## Hi there 👋
 
 <!--
